@@ -1,0 +1,2 @@
+# SQL window function analysis
+
