@@ -37,7 +37,8 @@ ecommerce-business-intelligence/
 │   └── Python Analysis
 │
 ├── SQL/
-│   └── SQL Queries
+│   ├── SQL Queries
+│   └── Task-04-Revenue-Decline-Analysis.md
 │
 ├── data/
 │   └── Dataset Documentation
@@ -106,10 +107,49 @@ The interactive Power BI dashboard includes KPI cards, monthly revenue trends, g
 - Common Table Expressions (CTEs)
 - Window functions
 - Revenue trend analysis
+- Conditional aggregation
+- Business performance analysis
 
-### Business Insights
+## 📈 Business Insights
 
-This section will be updated with validated findings from the analysis, including revenue trends, state-wise performance, and order status patterns.
+### Task 4: Revenue Decline Analysis
+
+**Business Problem:** Investigate the decline in e-commerce revenue by comparing May and June 2018.
+
+**Key Findings:**
+
+| Metric | May 2018 | June 2018 |
+|---|---:|---:|
+| Total Revenue | R$1,153,982.15 | R$1,023,880.50 |
+| Total Orders | 6,873 | 6,167 |
+| Average Order Value | R$167.90 | R$166.03 |
+ 
+- Overall revenue declined by approximately **11.28%**.
+- Total orders decreased by approximately **10.27%**.
+- Average Order Value decreased by approximately **1.11%**.
+- Delivered orders decreased from 6,749 to 6,099.
+- Cancellations decreased from 24 to 18, indicating that increased cancellations were not the primary explanation.
+
+**State-Level Findings:**
+
+- São Paulo (SP) revenue declined by 19.56%.
+- Rio de Janeiro (RJ) revenue declined by 16.94%.
+- São Paulo experienced a decrease of 434 orders.
+- Rio de Janeiro experienced a decrease of 117 orders.
+- Both states experienced a reduction in average order value.
+- SP and RJ together accounted for approximately 93.27% of the total revenue decline.
+
+**Business Recommendations:**
+
+1. Investigate declining order volume in São Paulo and Rio de Janeiro.
+2. Analyze product categories and basket composition to understand lower average order values.
+3. Examine customer purchasing patterns and repeat purchases.
+4. Develop targeted strategies for major revenue-generating states.
+5. Monitor revenue, order volume, and average order value regularly.
+
+**Conclusion:**
+
+The analysis indicates that the May-to-June 2018 revenue decline was primarily associated with fewer orders and lower average order value. São Paulo and Rio de Janeiro were the largest contributors to the decline.
 
 ## 🎯 Learning Objectives
 
@@ -144,4 +184,3 @@ Through this repository, I aim to strengthen my practical understanding of:
 ---
 
 ⭐ If you find this repository interesting, feel free to explore the projects and follow my analytics journey!
-
